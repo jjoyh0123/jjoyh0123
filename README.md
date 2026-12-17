@@ -1,7 +1,7 @@
 <div align="center">
 
 ### 조연화 Yeonhwa Jo 
-[![Portfolio](https://img.shields.io/badge/Portfolio-PDF-red?style=flat-square&logo=adobe-acrobat-reader)](https://jjoyh0123.github.io/portfolio/jyh_portfolio.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-PDF-red?style=flat-square&logo=adobe-acrobat-reader)](https://jjoyh0123.github.io/portfolio/포트폴리오_조연화.pdf)
 
 통신 · AI · 모빌리티 운영 경험을 바탕으로 AI 에이전트와 협업하며 프론트엔드 · 백엔드를 개발합니다
 
